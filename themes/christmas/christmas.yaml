@@ -1,0 +1,250 @@
+Christmas:
+  modes:
+    dark:
+      # Header:
+      app-header-background-color: rgb(36, 3, 3)
+      app-header-text-color: var(--primary-text-color)
+      app-header-selection-bar-color: var(--primary-color)
+      # Main Interface Colors
+      primary-color: rgb(228, 0, 20)
+      lovelace-background: url('/local/christmas/christmas-bg.webp') center / cover no-repeat fixed
+      primary-background-color: rgb(58, 3, 4)
+      secondary-background-color: rgb(58, 3, 4)
+      divider-color: rgb(66, 4, 4)
+      accent-color: var(--primary-color)
+      # Text
+      primary-text-color: rgb(229, 231, 235)
+      secondary-text-color: rgb(153, 161, 175)
+      text-primary-color: var(--primary-text-color)
+      disabled-text-color: rgb(106, 114, 130)
+      # Sidebar Menu
+      sidebar-icon-color: rgb(153, 161, 175)
+      sidebar-text-color: rgb(229, 231, 235)
+      sidebar-background-color: var(--app-header-background-color)
+      sidebar-selected-icon-color: var(--primary-color)
+      sidebar-selected-text-color: var(--sidebar-selected-icon-color)
+      # Buttons
+      paper-item-icon-color: rgb(153, 161, 175)
+      paper-item-icon-active-color: var(--primary-color)
+      # States and Badges
+      state-icon-color: var(--paper-item-icon-color)
+      state-icon-active-color: var(--paper-item-icon-active-color)
+      state-icon-unavailable-color: rgb(106, 114, 130)
+      # Sliders
+      paper-slider-knob-color: rgb(153, 161, 175)
+      paper-slider-knob-start-color: var(--paper-slider-knob-color)
+      paper-slider-pin-color: var(--paper-slider-active-color)
+      paper-slider-active-color: rgb(237, 178, 0)
+      paper-slider-secondary-color: var(--paper-slider-active-color)
+      slider-track-color: rgb(85 85 87)
+      # Labels
+      label-badge-background-color: var(--secondary-background-color)
+      label-badge-text-color: var(--primary-text-color)
+      label-badge-red: rgb(228, 0, 20)
+      label-badge-green: rgb(5, 223, 114)
+      label-badge-blue: rgb(20, 71, 230)
+      label-badge-yellow: rgb(237, 178, 0)
+      label-badge-gray: rgb(130, 24, 26)
+      # Cards
+      card-background-color: rgb(48, 3, 4)
+      ha-card-background: rgb(48, 3, 4)
+      ha-card-border-radius: '0px'
+      ha-card-border-color: none
+      ha-card-border-width: 0px
+      paper-dialog-background-color: var(--card-background-color)
+      paper-listbox-background-color: var(--card-background-color)
+      paper-card-background-color: var(--card-background-color)
+      # Switches
+      switch-checked-button-color: rgb(153, 161, 175)
+      switch-checked-track-color: rgb(20, 71, 230)
+      switch-unchecked-button-color: var(--switch-checked-button-color)
+      switch-unchecked-track-color: rgb(48, 3, 4)
+      # Toggles
+      paper-toggle-button-checked-button-color: var(--switch-checked-button-color)
+      paper-toggle-button-checked-bar-color: var(--switch-checked-track-color)
+      paper-toggle-button-unchecked-button-color: var(--switch-unchecked-button-color)
+      paper-toggle-button-unchecked-bar-color: var(--switch-unchecked-track-color)
+      # Table
+      table-row-background-color: rgb(130, 24, 26)
+      table-row-alternative-background-color: rgb(159, 7, 18)
+      data-table-background-color: rgb(50, 32, 32)
+      # Dropdowns
+      material-background-color: var(--table-row-background-color)
+      material-secondary-background-color: var(--table-row-alternative-background-color)
+      mdc-theme-surface: var(--secondary-background-color)
+      # Pre/Code
+      markdown-code-background-color: rgb(159, 7, 18)
+      # Checkboxes
+      mdc-checkbox-unchecked-color: rgb(153, 161, 175)
+      mdc-checkbox-disable-color: var(--disabled-text-color)
+      mdc-select-fill-color: rgb(50, 32, 32)
+      mdc-select-ink-color: var(--primary-text-color)
+      mdc-select-label-ink-color: var(--secondary-text-color)
+      mdc-select-idle-line-color: var(--primary-text-color)
+      mdc-select-dropdown-icon-color: rgb(153, 161, 175)
+      mdc-select-hover-line-color: var(--accent-color)
+      mdc-text-field-fill-color: var(--mdc-select-fill-color)
+      # Input
+      input-fill-color: var(--secondary-background-color)
+      input-dropdown-icon-color: var(--secondary-text-color)
+      input-ink-color: var(--primary-text-color)
+      input-label-ink-color: var(--secondary-text-color)
+      input-idle-line-color: var(--primary-text-color)
+      input-hover-line-color: var(--accent-color)
+      # Error, Warning, Success and Info colors
+      error-color: rgb(228, 0, 20)
+      warning-color: rgb(237, 178, 0)
+      sucess-color: rgb(5, 223, 114)
+      info-color: rgb(144, 197, 255)
+      # Progress bar
+      ha-bar-background-color: var(--slider-track-color)
+      # Mushroom Custom cards
+      mush-rgb-state-entity: 5, 223, 114
+      mush-rgb-green: 5, 223, 114
+      mush-rgb-yellow: 237, 178, 0
+      mush-rgb-orange: 254, 110, 0
+      mush-rgb-cyan: 20, 71, 230
+      mush-rgb-purple: 20, 71, 230
+      mush-rgb-pink: 228, 0, 20
+      mush-rgb-red: 228, 0, 20
+      mush-rgb-gray: 130, 24, 26
+      mush-rgb-disabled: 106, 114, 130
+      mush-icon-border-radius: 0%
+      mush-rgb-state-media-player: 5, 223, 114
+      #RGB
+      rgb-primary-text-color: 229, 231, 235
+      rgb-primary-color: 229, 231, 235
+      rgb-accent-color: 5, 223, 114
+      rgb-state-switch-color: var(--rgb-accent-color)
+      rgb-state-light-color: var(--rgb-accent-color)
+      rgb-state-fan-color: var(--rgb-accent-color)
+      rgb-state-script-color: var(--rgb-accent-color)
+      rgb-state-vacuum-color: var(--rgb-accent-color)
+      rgb-state-remote-color: var(--rgb-accent-color)
+      rgb-state-input-boolean-color: var(--rgb-accent-color)
+      rgb-state-humidifier-color: var(--rgb-accent-color)
+      rgb-state-cover-color: var(--rgb-accent-color)
+    light:
+      # Header:
+      app-header-background-color: rgb(255, 229, 229)
+      app-header-text-color: var(--primary-text-color)
+      app-header-selection-bar-color: var(--primary-color)
+      # Main Interface Colors
+      primary-color: rgb(191, 0, 15)
+      lovelace-background: url('/local/images/christmas-bg.webp') center / cover no-repeat fixed
+      primary-background-color: rgb(255, 250, 248)
+      secondary-background-color: rgb(255, 229, 229)
+      divider-color: rgb(245, 230, 230)
+      accent-color: var(--primary-color)
+      # Text
+      primary-text-color: rgb(46, 3, 3)
+      secondary-text-color: rgb(106, 114, 130)
+      text-primary-color: var(--primary-text-color)
+      disabled-text-color: rgb(159, 7, 18)
+      # Sidebar Menu
+      sidebar-icon-color: rgb(106, 114, 130)
+      sidebar-text-color: rgb(46, 3, 3)
+      sidebar-background-color: var(--app-header-background-color)
+      sidebar-selected-icon-color: var(--primary-color)
+      sidebar-selected-text-color: var(--sidebar-selected-icon-color)
+      # Buttons
+      paper-item-icon-color: rgb(106, 114, 130)
+      paper-item-icon-active-color: var(--primary-color)
+      # States and Badges
+      state-icon-color: var(--paper-item-icon-color)
+      state-icon-active-color: var(--paper-item-icon-active-color)
+      state-icon-unavailable-color: rgb(159, 7, 18)
+      # Sliders
+      paper-slider-knob-color: rgb(106, 114, 130)
+      paper-slider-knob-start-color: var(--paper-slider-knob-color)
+      paper-slider-pin-color: var(--paper-slider-active-color)
+      paper-slider-active-color: rgb(205, 137, 0)
+      paper-slider-secondary-color: var(--paper-slider-active-color)
+      slider-track-color: rgb(85 85 87)
+      # Labels
+      label-badge-background-color: var(--secondary-background-color)
+      label-badge-text-color: var(--primary-text-color)
+      label-badge-red: rgb(191, 0, 15)
+      label-badge-green: rgb(1, 102, 48)
+      label-badge-blue: rgb(20, 71, 230)
+      label-badge-yellow: rgb(205, 137, 0)
+      label-badge-gray: rgb(237, 229, 228)
+      # Cards
+      card-background-color: rgb(245, 230, 230)
+      ha-card-background: rgb(245, 230, 230)
+      ha-card-border-radius: '0px'
+      ha-card-border-color: none
+      ha-card-border-width: 0px
+      paper-dialog-background-color: var(--card-background-color)
+      paper-listbox-background-color: var(--card-background-color)
+      paper-card-background-color: var(--card-background-color)
+      # Switches
+      switch-checked-button-color: rgb(106, 114, 130)
+      switch-checked-track-color: rgb(1, 102, 48)
+      switch-unchecked-button-color: var(--switch-checked-button-color)
+      switch-unchecked-track-color: rgb(245, 230, 230)
+      # Toggles
+      paper-toggle-button-checked-button-color: var(--switch-checked-button-color)
+      paper-toggle-button-checked-bar-color: var(--switch-checked-track-color)
+      paper-toggle-button-unchecked-button-color: var(--switch-unchecked-button-color)
+      paper-toggle-button-unchecked-bar-color: var(--switch-unchecked-track-color)
+      # Table
+      table-row-background-color: rgb(237, 229, 228)
+      table-row-alternative-background-color: rgb(222, 212, 210)
+      data-table-background-color: rgb(249, 242, 239)
+      # Dropdowns
+      material-background-color: var(--table-row-background-color)
+      material-secondary-background-color: var(--table-row-alternative-background-color)
+      mdc-theme-surface: var(--secondary-background-color)
+      # Pre/Code
+      markdown-code-background-color: rgb(222, 212, 210)
+      # Checkboxes
+      mdc-checkbox-unchecked-color: rgb(106, 114, 130)
+      mdc-checkbox-disable-color: var(--disabled-text-color)
+      mdc-select-fill-color: rgb(249, 242, 239)
+      mdc-select-ink-color: var(--primary-text-color)
+      mdc-select-label-ink-color: var(--secondary-text-color)
+      mdc-select-idle-line-color: var(--primary-text-color)
+      mdc-select-dropdown-icon-color: rgb(106, 114, 130)
+      mdc-select-hover-line-color: var(--accent-color)
+      mdc-text-field-fill-color: var(--mdc-select-fill-color)
+      # Input
+      input-fill-color: var(--secondary-background-color)
+      input-dropdown-icon-color: var(--secondary-text-color)
+      input-ink-color: var(--primary-text-color)
+      input-label-ink-color: var(--secondary-text-color)
+      input-idle-line-color: var(--primary-text-color)
+      input-hover-line-color: var(--accent-color)
+      # Error, Warning, Success and Info colors
+      error-color: rgb(191, 0, 15)
+      warning-color: rgb(205, 137, 0)
+      sucess-color: rgb(1, 102, 48)
+      info-color: rgb(21, 93, 252)
+      # Progress bar
+      ha-bar-background-color: var(--slider-track-color)
+      # Mushroom Custom cards
+      mush-rgb-state-entity: 1, 102, 48
+      mush-rgb-green: 1, 102, 48
+      mush-rgb-yellow: 205, 137, 0
+      mush-rgb-orange: 240, 81, 0
+      mush-rgb-cyan: 20, 71, 230
+      mush-rgb-purple: 20, 71, 230
+      mush-rgb-pink: 191, 0, 15
+      mush-rgb-red: 191, 0, 15
+      mush-rgb-gray: 237, 229, 228
+      mush-rgb-disabled: 159, 7, 18
+      mush-icon-border-radius: 0%
+      mush-rgb-state-media-player: 1, 102, 48
+      #RGB
+      rgb-primary-text-color: 46, 3, 3
+      rgb-primary-color: 46, 3, 3
+      rgb-accent-color: 1, 102, 48
+      rgb-state-switch-color: var(--rgb-accent-color)
+      rgb-state-light-color: var(--rgb-accent-color)
+      rgb-state-fan-color: var(--rgb-accent-color)
+      rgb-state-script-color: var(--rgb-accent-color)
+      rgb-state-vacuum-color: var(--rgb-accent-color)
+      rgb-state-remote-color: var(--rgb-accent-color)
+      rgb-state-input-boolean-color: var(--rgb-accent-color)
+      rgb-state-humidifier-color: var(--rgb-accent-color)
+      rgb-state-cover-color: var(--rgb-accent-color)

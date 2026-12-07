@@ -54,6 +54,9 @@ You will then be prompted to add this repository, do so by clicking on `Add`, th
 ### Rosé pine dawn
 ![screenshot of dashboard with the rosé pine moon dawn applied](https://i.imgur.com/OJvpiBj.png)
 
+### Christmas
+A festive Christmas theme with deep reds and greens, perfect for the holiday season. Includes both dark and light modes.
+
 
 ## Thanks to
 
